@@ -1,0 +1,20 @@
+# Click Lock Configuration
+# Copy to ~/.config/click-lock/config.yaml and edit
+
+# Bluetooth device MAC address
+device_mac: "00:00:00:00:00:00"
+
+# Commands to lock/unlock screen
+lock_command: "loginctl lock-session"
+unlock_command: "loginctl unlock-session"
+
+# Sound files (leave empty to disable sound)
+sound_lock_file: "/home/hc/Documentos/clicky/sounds/lock.mp3"
+sound_unlock_file: "/home/hc/Documentos/clicky/sounds/lock.mp3"
+
+# Options
+play_sound: true
+auto_connect: true
+scan_on_connect_failure: true
+max_connect_retries: 5
+connect_retry_delay: 2
